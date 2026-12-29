@@ -7,7 +7,7 @@
 # the pins from these lines — this block is the single source of truth.
 x-images:
   traefik: &traefik-image ${TRAEFIK_IMAGE_TAG:-traefik:${TRAEFIK_IMAGE_VERSION:-3.8@sha256:1701c98c915dcfb1e7b38d2aac9b0ac9e0383c7f6fbc5a41bea5a8b5bef183ec}}
-  dashy: &dashy-image ${DASHY_IMAGE_TAG:-lissy93/dashy:${DASHY_IMAGE_VERSION:-4.10.11@sha256:8bfd927dde60b0dedf3d5184bfd34ec821e19857aaa05e7c2b0832a251328ae2}}
+  dashy: &dashy-image ${DASHY_IMAGE_TAG:-lissy93/dashy:${DASHY_IMAGE_VERSION:-4.10.12@sha256:0e1a0139590044f5d359f1d7e32c151914d9acb2b1edddaf5eb7d65aa9a58c88}}
 
 networks:
   dashy-network:
